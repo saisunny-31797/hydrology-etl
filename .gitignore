@@ -1,0 +1,5 @@
+.venv/
+hydrology.db
+raw_readings.json
+clean_measurements.json
+__pycache__/
